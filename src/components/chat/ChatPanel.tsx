@@ -28,21 +28,21 @@ export function ChatPanel() {
 
   const hasMessages = messages.length > 0;
 
-  if (!hasMessages) {
-    return (
-      <Center style={{ height: "100%", minHeight: 400 }}>
-        <Stack align="center" gap="lg">
-          <IconUpload size={48} color="gray" />
-          <Text size="xl" fw={500}>
-            Add a source to get started
-          </Text>
-          <Button variant="filled" size="md">
-            Upload a source
-          </Button>
-        </Stack>
-      </Center>
-    );
-  }
+  // if (!hasMessages) {
+  //   return (
+  //     <Center style={{ height: "100%", minHeight: 400 }}>
+  //       <Stack align="center" gap="lg">
+  //         <IconUpload size={48} color="gray" />
+  //         <Text size="xl" fw={500}>
+  //           Add a source to get started
+  //         </Text>
+  //         <Button variant="filled" size="md">
+  //           Upload a source
+  //         </Button>
+  //       </Stack>
+  //     </Center>
+  //   );
+  // }
 
   return (
     <Stack style={{ height: "100%" }} gap={0}>
@@ -59,7 +59,7 @@ export function ChatPanel() {
                 {message.role === "user" ? "U" : "AI"}
               </Avatar>
               <Paper
-                p="sm"  
+                p="sm"
                 style={{
                   flex: 1,
                   backgroundColor:
@@ -104,7 +104,7 @@ export function ChatPanel() {
             <ActionIcon
               type="submit"
               variant="filled"
-              disabled={!input.trim() || sources.length === 0}
+              // disabled={!input.trim() || sources.length === 0}
               loading={isLoading}
             >
               <IconSend size={16} />

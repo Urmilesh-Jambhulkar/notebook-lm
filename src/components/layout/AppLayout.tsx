@@ -15,7 +15,7 @@ export function AppLayout() {
     >
       <AppShell.Header>
         <Group h="100%" px="md" justify="space-between">
-          <Title order={3}>Untitled notebook</Title>
+          <Title order={3}>Unified Knowledge Guru</Title>
           <Group>
             <ActionIcon variant="subtle" color="gray">
               <IconShare size={20} />
