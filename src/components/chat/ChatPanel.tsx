@@ -59,7 +59,7 @@ export function ChatPanel() {
                 {message.role === "user" ? "U" : "AI"}
               </Avatar>
               <Paper
-                p="sm"
+                p="sm"  
                 style={{
                   flex: 1,
                   backgroundColor:
